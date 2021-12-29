@@ -2,7 +2,7 @@ A Digital Marketing course can provide you with a solid foundation in the digita
 
 Today, considering the number of digital marketing courses accessible, making an informed decision on the path to choose to learn digital marketing has become challenging. But our customized program is here as it will help you explore digital marketing tools in a real-world environment and help you learn through our guidance.
 
-The Digital Marketing course provides you with complete in-depth knowledge, business insights & marketing strategies to take your career to the next level. Our specialized training in a highly competitive industry enhances your career opportunities & income potential as a digital marketer.
+The [Digital Marketing Course](https://eduxfactor.com/digital-marketing-online-training) provides you with complete in-depth knowledge, business insights & marketing strategies to take your career to the next level. Our specialized training in a highly competitive industry enhances your career opportunities & income potential as a digital marketer.
 
 Essential Skills For Digital Marketing
 To become a professional digital marketer, you will need to have specific domain skills & knowledge in a variety of marketing sectors. Below are the demanding essential skills.
